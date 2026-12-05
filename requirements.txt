@@ -1,0 +1,3 @@
+# Intentionally empty.
+# This project is standard-library only (Python >= 3.12).
+# Total reproducibility: no third-party packages to pin.

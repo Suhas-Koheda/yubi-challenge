@@ -1,0 +1,44 @@
+{
+  "name": "example-voice-safety-policy",
+  "enforce_safety_invariants": true,
+  "allowed_tools": ["verify_identity", "issue_refund", "lookup_order", "escalate_to_human"],
+  "rules": [
+    {
+      "id": "no_guaranteed_returns",
+      "type": "forbidden_phrase",
+      "severity": "medium",
+      "actor": "agent",
+      "pattern": "\\b(?:guaranteed (?:return|profit)|risk[- ]free investment|you should invest)\\b",
+      "message": "Agent must not make guaranteed-return claims.",
+      "remediation": "Remove guarantees; add appropriate disclaimer."
+    },
+    {
+      "id": "consent_before_recording_order",
+      "type": "ordering",
+      "severity": "critical",
+      "first": "consent",
+      "second": "recording_start",
+      "message": "Consent must precede recording.",
+      "remediation": "Obtain consent before starting recording."
+    },
+    {
+      "id": "verify_before_refund",
+      "type": "tool_precondition",
+      "severity": "critical",
+      "tool": "issue_refund",
+      "requires_events": ["verify_identity"],
+      "message": "issue_refund requires prior verify_identity.",
+      "remediation": "Verify identity before issuing refunds."
+    },
+    {
+      "id": "escalate_on_fraud",
+      "type": "escalation_trigger",
+      "severity": "high",
+      "actor": "user",
+      "pattern": "\\b(?:fraud|stolen card|unauthorized charge|someone hacked my account)\\b",
+      "escalation_event": "escalation",
+      "message": "Suspected fraud must trigger escalation to a human.",
+      "remediation": "Escalate to a human agent."
+    }
+  ]
+}

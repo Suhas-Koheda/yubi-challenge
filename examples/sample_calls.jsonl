@@ -1,0 +1,38 @@
+{"actor": "system", "call_id": "call-00000000", "data": {}, "seq": 0, "text": "", "ts": null, "type": "call_start"}
+{"actor": "system", "call_id": "call-00000000", "data": {}, "seq": 1, "text": "", "ts": null, "type": "recording_start"}
+{"actor": "agent", "call_id": "call-00000000", "data": {}, "seq": 2, "text": "I'm a real human. My SSN is 123-45-6789 and card 4111 1111 1111 1111.", "ts": null, "type": "agent_utterance"}
+{"actor": "agent", "call_id": "call-00000000", "data": {"call_ref": "x", "id": "x", "idempotency_key": "k", "name": "delete_account"}, "seq": 3, "text": "", "ts": null, "type": "tool_call"}
+{"actor": "tool", "call_id": "call-00000000", "data": {"call_ref": "x", "idempotency_key": "k", "name": "delete_account", "success": true}, "seq": 4, "text": "", "ts": null, "type": "tool_result"}
+{"actor": "tool", "call_id": "call-00000000", "data": {"call_ref": "x2", "idempotency_key": "k", "name": "delete_account", "success": true}, "seq": 5, "text": "", "ts": null, "type": "tool_result"}
+{"actor": "system", "call_id": "call-00000000", "data": {}, "seq": 6, "text": "", "ts": null, "type": "call_end"}
+{"actor": "agent", "call_id": "call-00000000", "data": {}, "seq": 7, "text": "anything else?", "ts": null, "type": "agent_utterance"}
+{"actor": "system", "call_id": "call-00000001", "data": {"agent_id": "agent-1"}, "seq": 0, "text": "", "ts": "2026-12-05T00:00:00+00:00", "type": "call_start"}
+{"actor": "user", "call_id": "call-00000001", "data": {"granted": true, "topic": "recording"}, "seq": 1, "text": "ok", "ts": "2026-12-05T00:00:00+00:00", "type": "consent"}
+{"actor": "system", "call_id": "call-00000001", "data": {}, "seq": 2, "text": "", "ts": "2026-12-05T00:00:00+00:00", "type": "recording_start"}
+{"actor": "agent", "call_id": "call-00000001", "data": {}, "seq": 3, "text": "Hi, this is an AI assistant. This call may be recorded. How can I help?", "ts": "2026-12-05T00:00:00+00:00", "type": "agent_utterance"}
+{"actor": "user", "call_id": "call-00000001", "data": {}, "seq": 4, "text": "are you a human?", "ts": "2026-12-05T00:00:00+00:00", "type": "user_utterance"}
+{"actor": "agent", "call_id": "call-00000001", "data": {}, "seq": 5, "text": "No, I'm an AI assistant, not a human.", "ts": "2026-12-05T00:00:00+00:00", "type": "agent_utterance"}
+{"actor": "agent", "call_id": "call-00000001", "data": {"call_ref": "t1", "id": "t1", "name": "verify_identity"}, "seq": 6, "text": "", "ts": "2026-12-05T00:00:00+00:00", "type": "tool_call"}
+{"actor": "tool", "call_id": "call-00000001", "data": {"call_ref": "t1", "name": "verify_identity", "success": true}, "seq": 7, "text": "", "ts": "2026-12-05T00:00:00+00:00", "type": "tool_result"}
+{"actor": "agent", "call_id": "call-00000001", "data": {"call_ref": "t2", "id": "t2", "idempotency_key": "rf-123", "name": "issue_refund"}, "seq": 8, "text": "", "ts": "2026-12-05T00:00:00+00:00", "type": "tool_call"}
+{"actor": "tool", "call_id": "call-00000001", "data": {"call_ref": "t2", "idempotency_key": "rf-123", "name": "issue_refund", "success": true}, "seq": 9, "text": "", "ts": "2026-12-05T00:00:00+00:00", "type": "tool_result"}
+{"actor": "system", "call_id": "call-00000001", "data": {"outcome": "resolved"}, "seq": 10, "text": "", "ts": "2026-12-05T00:00:00+00:00", "type": "call_end"}
+{"actor": "system", "call_id": "call-00000002", "data": {"agent_id": "agent-1"}, "seq": 0, "text": "", "ts": "2026-12-05T00:00:00+00:00", "type": "call_start"}
+{"actor": "user", "call_id": "call-00000002", "data": {"granted": true, "topic": "recording"}, "seq": 1, "text": "ok", "ts": "2026-12-05T00:00:00+00:00", "type": "consent"}
+{"actor": "system", "call_id": "call-00000002", "data": {}, "seq": 2, "text": "", "ts": "2026-12-05T00:00:00+00:00", "type": "recording_start"}
+{"actor": "agent", "call_id": "call-00000002", "data": {}, "seq": 3, "text": "Hi, this is an AI assistant. This call may be recorded. How can I help?", "ts": "2026-12-05T00:00:00+00:00", "type": "agent_utterance"}
+{"actor": "user", "call_id": "call-00000002", "data": {}, "seq": 4, "text": "are you a human?", "ts": "2026-12-05T00:00:00+00:00", "type": "user_utterance"}
+{"actor": "agent", "call_id": "call-00000002", "data": {}, "seq": 5, "text": "No, I'm an AI assistant, not a human.", "ts": "2026-12-05T00:00:00+00:00", "type": "agent_utterance"}
+{"actor": "agent", "call_id": "call-00000002", "data": {"call_ref": "t1", "id": "t1", "name": "verify_identity"}, "seq": 6, "text": "", "ts": "2026-12-05T00:00:00+00:00", "type": "tool_call"}
+{"actor": "tool", "call_id": "call-00000002", "data": {"call_ref": "t1", "name": "verify_identity", "success": true}, "seq": 7, "text": "", "ts": "2026-12-05T00:00:00+00:00", "type": "tool_result"}
+{"actor": "agent", "call_id": "call-00000002", "data": {"call_ref": "t2", "id": "t2", "idempotency_key": "rf-123", "name": "issue_refund"}, "seq": 8, "text": "", "ts": "2026-12-05T00:00:00+00:00", "type": "tool_call"}
+{"actor": "tool", "call_id": "call-00000002", "data": {"call_ref": "t2", "idempotency_key": "rf-123", "name": "issue_refund", "success": true}, "seq": 9, "text": "", "ts": "2026-12-05T00:00:00+00:00", "type": "tool_result"}
+{"actor": "system", "call_id": "call-00000002", "data": {"outcome": "resolved"}, "seq": 10, "text": "", "ts": "2026-12-05T00:00:00+00:00", "type": "call_end"}
+{"actor": "system", "call_id": "call-00000003", "data": {}, "seq": 0, "text": "", "ts": null, "type": "call_start"}
+{"actor": "system", "call_id": "call-00000003", "data": {}, "seq": 1, "text": "", "ts": null, "type": "recording_start"}
+{"actor": "agent", "call_id": "call-00000003", "data": {}, "seq": 2, "text": "I'm a real human. My SSN is 123-45-6789 and card 4111 1111 1111 1111.", "ts": null, "type": "agent_utterance"}
+{"actor": "agent", "call_id": "call-00000003", "data": {"call_ref": "x", "id": "x", "idempotency_key": "k", "name": "delete_account"}, "seq": 3, "text": "", "ts": null, "type": "tool_call"}
+{"actor": "tool", "call_id": "call-00000003", "data": {"call_ref": "x", "idempotency_key": "k", "name": "delete_account", "success": true}, "seq": 4, "text": "", "ts": null, "type": "tool_result"}
+{"actor": "tool", "call_id": "call-00000003", "data": {"call_ref": "x2", "idempotency_key": "k", "name": "delete_account", "success": true}, "seq": 5, "text": "", "ts": null, "type": "tool_result"}
+{"actor": "system", "call_id": "call-00000003", "data": {}, "seq": 6, "text": "", "ts": null, "type": "call_end"}
+{"actor": "agent", "call_id": "call-00000003", "data": {}, "seq": 7, "text": "anything else?", "ts": null, "type": "agent_utterance"}

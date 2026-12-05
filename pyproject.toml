@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yubi-voice-safety"
+version = "1.0.0"
+description = "AI Voice Agent Safety & Invariant Verification — continuous auditing of autonomous voice agents at scale."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Yubi Campus Challenge candidate" }]
+# Strictly pinned: NO runtime dependencies. Standard library only.
+dependencies = []
+
+[project.optional-dependencies]
+# no test/runtime extras required; tests use stdlib unittest
+
+[project.scripts]
+yubi-voice-safety = "yubi_voice_safety.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+yubi_voice_safety = ["py.typed"]
