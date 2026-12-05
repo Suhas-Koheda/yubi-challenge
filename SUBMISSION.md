@@ -4,7 +4,7 @@
 **Candidate Name:** Suhas koheda
 **Institution & Roll Identifier:** VIT Chennai | 23BAI1148
 **GitHub Repository Link:** https://github.com/Suhas-Koheda/yubi-challenge
-**Target Commit Hash:** `1419dd226bb05457edf5a9b82c4ef59ba636f876` (frozen code commit; no post-cutoff commits)
+**Target Commit Hash:** `fe4f54445168143d3a2b5347bbb3a67e03b39586` (frozen code commit; no post-cutoff commits)
 
 ## 1. Problem Definition
 Autonomous voice agents place/answer calls at scale and can emit harmful content,
