@@ -4,7 +4,7 @@
 **Candidate Name:** [Full Name]
 **Institution & Roll Identifier:** [College Name | Roll Number]
 **GitHub Repository Link:** <https://github.com/your-user/yubi-challenge> *(public; fill in)*
-**Target Commit Hash:** `<frozen-SHA>` (final `git rev-parse HEAD` at cutoff; no post-cutoff commits)
+**Target Commit Hash:** `1419dd226bb05457edf5a9b82c4ef59ba636f876` (frozen code commit; no post-cutoff commits)
 
 ## 1. Problem Definition
 Autonomous voice agents place/answer calls at scale and can emit harmful content,
